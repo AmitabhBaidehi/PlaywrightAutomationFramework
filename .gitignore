@@ -1,0 +1,21 @@
+# Build output directories
+bin/
+obj/
+TestResults/
+
+# IDE files
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Playwright artifacts & binaries
+.playwright/
+playwright-report/
+test-results/
+
+# OS metadata
+.DS_Store
+Thumbs.db
