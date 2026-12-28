@@ -1,5 +1,7 @@
 # Playwright .NET UI Test Automation Framework
 
+[![CI](https://github.com/AmitabhBaidehi/PlaywrightAutomationFramework/actions/workflows/ci.yml/badge.svg)](https://github.com/AmitabhBaidehi/PlaywrightAutomationFramework/actions/workflows/ci.yml)
+
 A production-quality, scalable UI test automation framework built with **Microsoft.Playwright**, **NUnit**, and **.NET 8**. Designed using the **Page Object Model (POM)** pattern targeting the public e-commerce showcase site [Sauce Demo](https://www.saucedemo.com).
 
 ---
@@ -56,7 +58,7 @@ PlaywrightAutomationFramework/
 
 1. **Clone the repository**:
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/AmitabhBaidehi/PlaywrightAutomationFramework.git
    cd PlaywrightAutomationFramework
    ```
 
@@ -124,6 +126,16 @@ The included GitHub Actions workflow (`.github/workflows/ci.yml`) executes on ev
 6. Runs all NUnit test suites and publishes test results
 
 ---
+
+## Suggested GitHub Topics
+
+`playwright`, `dotnet`, `csharp`, `nunit`, `test-automation`, `ui-testing`, `page-object-model`, `e2e-testing`, `github-actions`
+
+## Roadmap
+
+- Parallel test execution & sharding in CI
+- Allure / HTML trace-viewer reporting artifacts
+- Additional checkout & negative-path e-commerce scenarios
 
 ## License
 
